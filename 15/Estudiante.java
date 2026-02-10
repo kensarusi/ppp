@@ -13,7 +13,7 @@ class Estudiante {
         this.calificaciones = new double[3];
     }
     
-    // Método para ingresar calificaciones
+    //  calificaciones
     public void ingresarCalificaciones() {
         Scanner scanner = new Scanner(System.in);
         System.out.println("Ingrese las 3 calificaciones para " + nombre + ":");
@@ -24,7 +24,7 @@ class Estudiante {
         }
     }
     
-    // Método para calcular promedio
+    // calcular promedio
     public double calcularPromedio() {
         double suma = 0;
         for (double calificacion : calificaciones) {
@@ -33,12 +33,12 @@ class Estudiante {
         return suma / 3;
     }
     
-    // Método para determinar si aprueba
+    // Determinar si aprueba
     public boolean aprueba() {
         return calcularPromedio() >= 60;
     }
     
-    // Método para mostrar información
+    // Mostrar información
     public void mostrarInformacion() {
         System.out.println("\n=== Información del Estudiante ===");
         System.out.println("Nombre: " + nombre);

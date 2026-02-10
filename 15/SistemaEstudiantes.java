@@ -1,3 +1,5 @@
+import java.util.Scanner;
+
 public class SistemaEstudiantes {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
@@ -10,13 +12,13 @@ public class SistemaEstudiantes {
         System.out.print("Ingrese curso matriculado: ");
         String curso = scanner.nextLine();
         
-        // Crear objeto Estudiante
+        // Crear Estudiante
         Estudiante estudiante = new Estudiante(nombre, curso);
         
-        // Ingresar calificaciones
+        // calificaciones
         estudiante.ingresarCalificaciones();
         
-        // Mostrar información
+        // Mostrar 
         estudiante.mostrarInformacion();
         
         scanner.close();
